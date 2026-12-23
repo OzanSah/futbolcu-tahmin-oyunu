@@ -18,6 +18,7 @@
   let previousId = null;
   let match = null;
   let roundTimerInterval = null;
+  let reactionTimer = null;
   let soundEngine = null;
   let failureAudioBuffer = null;
   let failureAudioPromise = null;
@@ -71,6 +72,7 @@
   }
   function playReaction(text,interrupt=true,rate=.88){
     if(!('speechSynthesis'in window)||!window.SpeechSynthesisUtterance)return;
+    clearTimeout(reactionTimer);reactionTimer=null;
     if(interrupt)window.speechSynthesis.cancel();
     const voice=new SpeechSynthesisUtterance(text);voice.lang=language==='en'?'en-US':'tr-TR';voice.rate=rate;voice.pitch=.82;voice.volume=.8;
     const preferred=window.speechSynthesis.getVoices().find(item=>item.lang.toLowerCase().startsWith(language==='en'?'en':'tr'));if(preferred)voice.voice=preferred;
@@ -78,10 +80,8 @@
   }
   function queueReaction(text,delay,rate=.88){
     if(!('speechSynthesis'in window)||!window.SpeechSynthesisUtterance)return;
-    const speech=window.speechSynthesis;speech.cancel();
-    const voice=new SpeechSynthesisUtterance(text);voice.lang=language==='en'?'en-US':'tr-TR';voice.rate=rate;voice.pitch=.82;voice.volume=.8;
-    const preferred=speech.getVoices().find(item=>item.lang.toLowerCase().startsWith(language==='en'?'en':'tr'));if(preferred)voice.voice=preferred;
-    speech.speak(voice);speech.pause();window.setTimeout(()=>speech.resume(),delay);
+    clearTimeout(reactionTimer);window.speechSynthesis.cancel();
+    reactionTimer=window.setTimeout(()=>{reactionTimer=null;playReaction(text,true,rate);},delay);
   }
   function announceTurn(name){playReaction(language==='en'?`${name}'s turn.`:`Sıradaki oyuncu ${name}.`,false);}
   const messages={
