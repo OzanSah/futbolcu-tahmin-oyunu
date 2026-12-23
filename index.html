@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101c19">
+  <title>Futbolcu Tahmin Oyunu</title>
+  <link rel="stylesheet" href="styles.css?v=score-panel-spacing-3">
+  <link rel="stylesheet" href="lookup.css">
+  <link rel="stylesheet" href="autocomplete.css">
+  <script src="players.js?v=admin-rating-easy-mode-20261223" defer></script>
+  <script src="data/wikidata_player_catalog.js" defer></script>
+  <script src="data/openfootballbase_player_catalog.js?v=ea-fc27-ratings-7-manual-low-ratings" defer></script>
+  <script src="data/player_exclusions.js?v=master-zero-ratings-1" defer></script>
+  <script src="data/player_admin_ratings.js?v=admin-rating-easy-mode-20261223-2" defer></script>
+  <script src="app.js?v=easy-random-retired-20261223" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="Futbolcu Tahmin Oyunu ana sayfa">
+        <span class="brand-mark">FT</span>
+        <span><strong>Futbolcu Tahmin Oyunu</strong><small>Ailece futbolcu tahmini</small></span>
+      </a>
+      <div class="topbar-right">
+        <span class="live-dot"></span><span class="prototype-label">OYNANABİLİR PROTOTİP</span><label class="language-picker" aria-label="Dil seçimi"><select id="languageSelect" aria-label="Dil"><option value="tr">🇹🇷 TR</option><option value="en">🇬🇧 ENG</option></select></label>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="intro-row">
+        <h1>Kariyerini tanı. <em>Oyuncuyu yakala.</em></h1>
+        <p class="intro-copy">İpuçları zor başlar, kolaylaşır. Cevabı erken bilen daha çok puan alır.</p>
+      </section>
+
+      <section id="matchTab" class="tab-panel is-active">
+        <div id="setupPanel" class="setup-layout">
+          <div class="panel setup-card">
+            <div class="section-heading">
+              <div><p class="eyebrow">MAÇI KUR</p><h2>Kimler oynuyor?</h2></div>
+              <span class="step-chip" id="playerCountBadge">2 OYUNCU</span>
+            </div>
+            <div class="setup-options">
+              <label class="field"><span id="playerCountLabel">Katılımcı sayısı</span><select id="playerCount"><option value="1">1 kişi</option><option value="2" selected>2 kişi</option><option value="3">3 kişi</option><option value="4">4 kişi</option></select></label>
+              <label class="field"><span id="difficultyLabel">Oyun modu</span><select id="difficulty"><option value="normal" selected>Normal</option><option value="easy">Kolay</option></select></label>
+            </div>
+            <div id="playerInputs" class="player-inputs"></div>
+            <label class="field rounds-field"><span id="roundCountLabel">Tur sayısı</span><select id="roundCount"><option value="5">5 tur · kısa maç</option><option value="10">10 tur · tam maç</option></select></label>
+            <button id="startMatch" class="button button-primary button-wide" type="button">Maçı başlat <span>→</span></button>
+            <p id="quickRules" class="micro-copy setup-quick-rules">20 saniye · Pas/yanlış −1 · Ek ipucu −2</p>
+            <details class="setup-details">
+              <summary>Kurallar ve havuz bilgisi</summary>
+              <p id="scoringNote" class="micro-copy">İlk ipucu ücretsiz. Ek ipucu geldikçe o tahmin hakkının puanı düşer.</p>
+              <p id="retiredLimitNote" class="micro-copy">Son kulüp kaydı 2020 veya daha eski olan oyuncular emekli kabul edilir: 5 turda en fazla 1, 10 turda en fazla 2 kez çıkar.</p>
+              <p id="multiPlayerRuleNote" class="micro-copy">3 kişide puan 25’ten, 4 kişide 22’den başlar. Pas/yanlış 1, ek ipucu 2 puan düşürür; puan sıfırlanınca tur biter. İlk dört tahmin hakkından sonra ad ve soyad harf ipuçları açılır.</p>
+              <p id="timerNote" class="micro-copy">Her tahmin hakkı için 20 saniye. İpucu açılınca veya sıra değişince sayaç yenilenir.</p>
+              <p id="poolStats" class="micro-copy"></p>
+              <button id="openRecords" class="text-button" data-open-tab="records" type="button">Rekorları Gör <span>↗</span></button>
+            </details>
+          </div>
+          <aside class="panel how-card">
+            <div class="mini-pitch"><span class="pitch-circle"></span><span class="pitch-line"></span><b>10</b><b>7</b><b>4</b><b>1</b></div>
+            <p class="eyebrow">NASIL OYNANIR?</p>
+            <h3>İpucu açıldıkça<br>puan azalır.</h3>
+            <p>Pas ver ya da tahmin et. Sıra katılımcılar arasında döner; her yeni futbolcuda ilk başlayan değişir.</p>
+            <button class="text-button" data-open-tab="rules" type="button">Puanlama Tablosunu Gör <span>↗</span></button>
+          </aside>
+        </div>
+
+        <div id="gamePanel" class="game-layout is-hidden">
+          <div class="game-main panel">
+            <div class="game-topline"><span id="roundLabel" class="step-chip">TUR 1 / 5</span><span id="roundTimer" class="timer-chip" aria-label="Soru için kalan süre">00:20</span><span class="eyebrow">KİM BU FUTBOLCU?</span><button id="endMatch" class="quiet-button" type="button">Maçı bitir</button></div>
+            <div class="turn-heading"><div><p id="turnEyebrow" class="eyebrow">SIRA</p><h2 id="turnName">Oyuncu 1</h2></div><div class="points-bubble"><strong id="availablePoints">10</strong><small>PUAN</small></div></div>
+            <div class="clue-box"><div class="clue-box-heading"><span id="clueNumber" class="clue-number">İPUCU 1</span><span id="bonusStar" class="bonus-star is-hidden" aria-label="Rating bonusu">★</span></div><p id="clueText">İpucu burada görünür.</p></div>
+            <div id="gameHintList" class="revealed-hints"></div>
+            <form id="guessForm" class="guess-form">
+              <div class="field"><label id="guessFieldLabel" class="guess-field-label" for="guessInput">Futbolcu tahminin</label><div class="guess-entry"><div class="guess-input-row"><input id="guessInput" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="guessSuggestionOptions" placeholder="Oyuncunun adını yaz…" autocomplete="off" required><button id="guessSubmit" class="button button-primary" type="submit">Tahmin et</button></div><div id="guessSuggestionMenu" class="guess-suggestions is-hidden"><p id="guessSuggestionMeta" class="guess-suggestion-meta"></p><div id="guessSuggestionOptions" class="guess-suggestion-options" role="listbox"></div></div></div></div>
+            </form>
+            <div id="gameActions" class="game-actions"><button id="requestHint" class="button button-secondary" type="button">Ek ipucu iste <span>−2 puan</span></button><button id="passTurn" class="button button-ghost" type="button">Pas ver <span>→</span></button></div>
+            <p id="gameMessage" class="game-message" aria-live="polite"></p>
+            <div id="roundResult" class="round-result is-hidden"></div>
+          </div>
+          <aside class="panel score-panel">
+            <div class="section-heading"><div><p class="eyebrow">MAÇ SKORU</p><h3>Skor tablosu</h3></div><span class="score-icon">✦</span></div>
+            <div id="scoreRows" class="score-rows"></div>
+            <div class="score-divider"></div>
+            <button id="nextRound" class="button button-primary button-wide is-hidden" type="button">Sonraki futbolcu <span>→</span></button>
+            <p id="scoreStepsHeading" class="eyebrow">PUAN BASAMAKLARI</p>
+            <div id="scoreSteps" class="score-steps"><span>10</span><span>9 / 7</span><span>6 / 4</span><span>3 / 1</span><span>0</span></div>
+            <p id="bonusNote" class="micro-copy">Rating 1–4: yanıp sönen yıldız ve ×5 bonus. Rating 5: sabit yıldız ve ×2 bonus. Çarpan, ipucu cezasından sonra uygulanır.</p>
+          </aside>
+        </div>
+      </section>
+
+      <section id="rulesTab" class="tab-panel">
+        <div class="lab-intro"><div><p class="eyebrow">OYUN TASLAĞI v0.1</p><h2>Kurallar ve rating tablosu</h2><button id="returnFromRules" class="text-button" data-open-tab="match" type="button">Maça dön <span>→</span></button></div><p>Rating futbolcunun bilinirliğini belirler. Tur puanı ise ipucu akışına göre verilir.</p></div>
+        <div class="rules-grid">
+          <div class="panel rules-card"><p id="twoPlayerRuleEyebrow" class="eyebrow">2 KİŞİ · 4 TAHMİN HAKKI</p><h3>Sıra katılımcılar arasında döner.</h3><div class="rules-table"><div class="rules-row rules-head"><span>Hak</span><span>Sıra</span><span>İpucusuz</span><span>Ek ipucuyla</span></div><div class="rules-row"><span>1</span><span>İlk katılımcı</span><b>10</b><span>—</span></div><div class="rules-row"><span>2</span><span>Sıradaki</span><b>9</b><b>7</b></div><div class="rules-row"><span>3</span><span>Sıradaki</span><b>6</b><b>4</b></div><div class="rules-row"><span>4</span><span>Sıradaki</span><b>3</b><b>1</b></div><div class="rules-row"><span>Son</span><span>Tur biter</span><b>0</b><span>—</span></div></div><p class="micro-copy">Başlangıç ipucu ücretsizdir. Ek ipucu o tahmin hakkından 2 puan düşürür. Pas veya yanlış cevap sırayı geçirir.</p><p id="multiPlayerRuleCopy" class="micro-copy">3 kişide puan 25’ten, 4 kişide 22’den başlar. Pas/yanlış 1, ek ipucu 2 puan düşürür. Puan sıfırlanınca tur biter. İlk dört tahmin hakkından sonra ad ve soyad harf ipuçları açılır.</p></div>
+          <div class="panel rules-card rating-card"><p class="eyebrow">BİLİNİRLİK RATING’İ</p><h3>Genel tanınırlık ölçeği</h3><div class="rating-list"><div><b>10</b><span>Futbol takip etmeyenlerin bile çoğunun tanıyacağı dünya çapında ikon</span></div><div><b>9</b><span>Dünya çapında çok tanınan yıldız; büyük turnuva, ödül veya kulüp başarılarıyla öne çıkmış</span></div><div><b>8</b><span>Uluslararası düzeyde tanınan üst düzey oyuncu; büyük lig veya millî takımda iz bırakmış</span></div><div><b>7</b><span>Futbolu düzenli takip edenlerin çoğunun tanıyacağı; güçlü lig veya kulüpte öne çıkmış</span></div><div><b>6</b><span>Kendi ülkesi veya bölgesinde iyi tanınan; uluslararası bilinirliği daha sınırlı</span></div><div><b>5</b><span>Futbol meraklılarının bir bölümünün tanıyacağı; önemli bir kulüp ya da dönemde iz bırakmış. Sabit ★ ve ×2 puan.</span></div><div><b>4</b><span>Belirli lig, kulüp veya taraftar çevresinde tanınan. Yanıp sönen ★ ve ×5 puan.</span></div><div><b>3</b><span>İlgili ülkenin ligi veya kulüp tarihini yakından izleyenlerin tanıyacağı. Yanıp sönen ★ ve ×5 puan.</span></div><div><b>2</b><span>Dar bir futbol çevresinde bilinen; genel havuzda zorlayıcı profil. Yanıp sönen ★ ve ×5 puan.</span></div><div><b>1</b><span>Çok az kişinin tanıyacağı; niş veya yerel düzeyde bilinen. Yanıp sönen ★ ve ×5 puan.</span></div></div><p class="micro-copy">Rating hedef kitleye göre değişir; ülke veya aktiflik tek başına rating’i belirlemez. 6–10 normal puan değerinde oynanır. Admin yıldızlı sorular için EA FC genel puanını yalnızca ek referans olarak kullanabilir; yıldız kararını aile hedef kitlesine göre verir.</p></div>
+          <div class="panel rules-card clue-card"><p class="eyebrow">4 İPUCU · ZORDAN KOLAYA</p><h3>Bir profil nasıl açılır?</h3><div class="clue-preview-row"><b>01</b><span>Başlangıç ipucu</span><strong>10</strong></div><div class="clue-preview-row"><b>02</b><span>Ek ipucu</span><strong>−2</strong></div><div class="clue-preview-row"><b>03</b><span>Ek ipucu</span><strong>−2</strong></div><div class="clue-preview-row"><b>04</b><span>Son ipucu</span><strong>−2</strong></div><p class="micro-copy">Kulüp geçmişini doğrulamak için tercih edilen kaynak: Transfermarkt.</p></div>
+        </div>
+      </section>
+
+      <section id="recordsTab" class="tab-panel">
+        <div class="lab-intro"><div><p id="highScoreEyebrow" class="eyebrow">MAÇ GEÇMİŞİ</p><h2 id="highScoreHeading">En yüksek skorlar</h2><button id="returnFromRecords" class="text-button" data-open-tab="match" type="button">Maça dön <span>→</span></button></div><p id="highScoreDescription">Maç bitince oyuncu skorları tarih ve saatle kaydedilir. Kayıtlar bu tarayıcıda saklanır.</p></div>
+        <div class="panel high-score-panel">
+          <div class="high-score-head"><span id="highScorePlayerHead">Oyuncu</span><span id="highScorePointsHead">Puan</span><span id="highScoreTimeHead">Maçın bittiği zaman</span></div>
+          <div id="highScoreRows" class="high-score-rows"></div>
+          <p id="highScoreEmpty" class="micro-copy">Henüz tamamlanmış maç yok. İlk maçtan sonra skorlar burada görünür.</p>
+        </div>
+      </section>
+    </main>
+    <footer><span>FT</span><p>Futbolcu Tahmin Oyunu <small>· ailece oynanacak futbolcu tahmin oyunu</small></p><p class="data-attribution">Veri: <a href="https://github.com/florentfougeres/OpenFootballBase-Data" target="_blank" rel="noreferrer">OpenFootballBase</a> · Wikipedia katkıcıları, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noreferrer">CC BY-SA 4.0</a> · <a href="https://www.wikidata.org/wiki/Wikidata:Licensing" target="_blank" rel="noreferrer">Wikidata CC0</a> · <a href="https://github.com/openfootball" target="_blank" rel="noreferrer">OpenFootball CC0</a> · <a href="https://www.ea.com/games/ea-sports-fc/ratings" target="_blank" rel="noreferrer">EA FC oyuncu puanları (admin referansı)</a></p><p class="footer-version">Prototip 0.2</p></footer>
+  </div>
+</body>
+</html>
