@@ -328,6 +328,8 @@
   $$('[data-open-tab]').forEach(button=>button.addEventListener('click',()=>setTab(button.dataset.openTab)));
 
   function isRetiredByCareerHistory(profile){
+    if(profile?.retired===true)return true;
+    if(profile?.retired===false)return false;
     const career=profile?.career;
     if(!Array.isArray(career)||!career.length||career.some(spell=>spell.endYear==null||spell.endYear===''))return false;
     const years=career.map(spell=>Number(spell.endYear)).filter(Number.isFinite);

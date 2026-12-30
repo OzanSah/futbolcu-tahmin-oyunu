@@ -101,5 +101,442 @@ window.PLAYER_POOL = [
   { id:"tolgazengin", name:"Tolga Zengin", country:"Türkiye", flag:'🇹🇷', rating:8, playedInTurkey:true, clubs:["Trabzon İdmanocağı", "Trabzonspor", "Beşiktaş"], clues:["Hopa doğumlu Türk kaleci futbola Trabzon İdmanocağı’nda başladı.", "1998’de Trabzonspor altyapısına geçti ve 2003’te A takıma yükseldi.", "2013’te Trabzonspor kaptanıyken Beşiktaş’a transfer oldu.", "Türkiye A millî takımında 22 kez forma giydi."], sourceUrl:"https://www.bjk.com.tr/tr/haber/56137/" },
   { id:"semihkaya", name:"Semih Kaya", country:"Türkiye", flag:'🇹🇷', rating:8, playedInTurkey:true, clubs:["Aliağa Petkimspor", "Galatasaray", "Gaziantepspor", "Kartalspor", "Sparta Prag", "Yeni Malatyaspor"], clues:["Bergama’da doğan Türk stoper, Aliağa Petkimspor’dan Galatasaray altyapısına geçti.", "Gaziantepspor ve Kartalspor’da kiralık oynadıktan sonra 2011’de Galatasaray’a döndü.", "Sparta Prag ve Yeni Malatyaspor’da da forma giydi.", "Galatasaray’la dört lig şampiyonluğu kazandı ve 2022’de profesyonel kariyerini bitirdi."], sourceUrl:"https://www.trthaber.com/haber/spor/semih-kaya-profesyonel-futbol-kariyerini-noktaladi-701079.html" },
   { id:"yasinoztekin", name:"Yasin Öztekin", country:"Türkiye", flag:'🇹🇷', rating:8, playedInTurkey:true, clubs:["Borussia Dortmund", "Gençlerbirliği", "Trabzonspor", "Kayseri Erciyesspor", "Galatasaray", "Göztepe", "Sivasspor", "Uşakspor"], clues:["Dortmund’da doğan bu Türk kanat oyuncusu Borussia Dortmund altyapısında on yıl geçirdi.", "2011’de Gençlerbirliği’ne, ardından Trabzonspor ve Kayseri Erciyesspor’a geçti.", "2014’te Galatasaray’a katıldı ve 2015’te kazanılan üç kupada önemli rol oynadı.", "2026 TFF kayıtlarında Uşakspor’da görünüyor; kariyerinde Göztepe ve Sivasspor da var."], sourceUrl:"https://www.tff.org/Default.aspx?kisiID=1384873&pageId=526" },
-  { id:"alisasalvural", name:"Ali Şaşal Vural", country:"Türkiye", flag:'🇹🇷', rating:6, playedInTurkey:true, clubs:["Altay", "Eskişehirspor", "Sivasspor"], clues:["İzmir’in Konak ilçesinde doğan Türk kaleci futbola Altay’da başladı.", "2009’da Altay’da profesyonel oldu.", "2014’te Eskişehirspor’a transfer oldu.", "2018’den beri Sivasspor forması giyiyor."], sourceUrl:"https://www.tff.org/Default.aspx?kisiId=876250&pageId=526" }
+  { id:"alisasalvural", name:"Ali Şaşal Vural", country:"Türkiye", flag:'🇹🇷', rating:6, playedInTurkey:true, clubs:["Altay", "Eskişehirspor", "Sivasspor"], clues:["İzmir’in Konak ilçesinde doğan Türk kaleci futbola Altay’da başladı.", "2009’da Altay’da profesyonel oldu.", "2014’te Eskişehirspor’a transfer oldu.", "2018’den beri Sivasspor forması giyiyor."], sourceUrl:"https://www.tff.org/Default.aspx?kisiId=876250&pageId=526" },
+
+  {
+      "id": "gokhantore",
+      "name": "Gökhan Töre",
+      "country": "Türkiye",
+      "flag": "🇹🇷",
+      "ratingBand": "6+",
+      "clubs": [
+        "Hamburg",
+        "Chelsea",
+        "Beşiktaş",
+        "Yeni Malatyaspor",
+        "Adana Demirspor",
+        "Konyaspor"
+      ],
+      "clues": [
+        "Bu Türk kanat oyuncusu kariyerinde Hamburg forması giydi.",
+        "Köln’de doğdu ve 17 yaşında Chelsea’ye transfer oldu.",
+        "Chelsea genç takımıyla FA Gençlik Kupası ve Rezerv Lig zaferleri yaşadı.",
+        "Kariyerinde Hamburg, Chelsea, Beşiktaş, Yeni Malatyaspor, Adana Demirspor ve Konyaspor’da oynadı."
+      ],
+      "articleUrl": "https://www.tff.org/Default.aspx?kisiID=1063503&pageId=526"
+    },
+    {
+      "id": "sabrisaroglu",
+      "name": "Sabri Sarıoğlu",
+      "country": "Türkiye",
+      "flag": "🇹🇷",
+      "ratingBand": "6+",
+      "clubs": [
+        "Yeni Özkartalspor",
+        "Galatasaray",
+        "Göztepe"
+      ],
+      "clues": [
+        "Bu Türk futbolcu kariyerinde Galatasaray forması giydi.",
+        "Çarşamba’da doğdu; 1995’te Yeni Özkartalspor’da futbola başladı.",
+        "Galatasaray altyapısından A takıma yükselip kulüple beş lig şampiyonluğu yaşadı.",
+        "Kariyerindeki kulüpler Yeni Özkartalspor, Galatasaray ve Göztepe’dir."
+      ],
+      "retired": true,
+      "articleUrl": "https://www.tff.org/Default.aspx?kisiID=481718&pageId=526"
+    },
+    {
+      "id": "ugurboral",
+      "name": "Uğur Boral",
+      "country": "Türkiye",
+      "flag": "🇹🇷",
+      "ratingBand": "6+",
+      "clubs": [
+        "Gaziosmanpaşa Karadenizspor",
+        "Alibeyköyspor",
+        "Kocaelispor",
+        "Gençlerbirliği",
+        "Ankaraspor",
+        "Fenerbahçe"
+      ],
+      "clues": [
+        "Bu Türk oyuncu kariyerinde Kocaelispor forması giydi.",
+        "İstanbul’da doğdu; futbola Gaziosmanpaşa Karadenizspor’da başladı.",
+        "Kocaelispor, Gençlerbirliği ve Ankaraspor’dan sonra 2006’da Fenerbahçe’ye transfer edildi.",
+        "Kariyerinde Gaziosmanpaşa Karadenizspor, Alibeyköyspor, Kocaelispor, Gençlerbirliği, Ankaraspor ve Fenerbahçe’de oynadı."
+      ],
+      "retired": true,
+      "articleUrl": "https://www.tff.org/Resources/TFF/Documents/2-95%20Turkce.pdf#page=25"
+    },
+    {
+      "id": "tayfurhavutcu",
+      "name": "Tayfur Havutçu",
+      "country": "Türkiye",
+      "flag": "🇹🇷",
+      "ratingBand": "6+",
+      "clubs": [
+        "SV Darmstadt 98",
+        "Fenerbahçe",
+        "Kocaelispor",
+        "Beşiktaş"
+      ],
+      "clues": [
+        "Bu Türk orta saha oyuncusu kariyerinde Kocaelispor forması giydi.",
+        "1970’te Almanya’da doğdu ve kariyerinin bir bölümünü SV Darmstadt 98’de geçirdi.",
+        "Fenerbahçe ve Kocaelispor’da oynadıktan sonra Beşiktaş’a katıldı.",
+        "Kulüp kariyerinde SV Darmstadt 98, Fenerbahçe, Kocaelispor ve Beşiktaş yer aldı."
+      ],
+      "retired": true,
+      "articleUrl": "https://bjk.com.tr/tr/oyuncu/372/tayfur_havutcu.html?fromMobile=true"
+    },
+    {
+      "id": "ergunpenbe",
+      "name": "Ergün Penbe",
+      "country": "Türkiye",
+      "flag": "🇹🇷",
+      "ratingBand": "6+",
+      "clubs": [
+        "Gençlerbirliği",
+        "Galatasaray",
+        "Gaziantepspor"
+      ],
+      "clues": [
+        "Bu Türk futbolcu kariyerinde Gençlerbirliği forması giydi.",
+        "1972 doğumlu oyuncu profesyonel kariyerinin erken döneminde Galatasaray’a geçti.",
+        "Galatasaray’da uzun yıllar oynadı; 2000 Avrupa Şampiyonası ve 2002 Dünya Kupası kadrolarında yer aldı.",
+        "Kariyerindeki kulüpler Gençlerbirliği, Galatasaray ve Gaziantepspor’dur."
+      ],
+      "retired": true,
+      "articleUrl": "https://www.tff.org/Default.aspx?kisiId=23330&pageId=30"
+    },
+    {
+      "id": "hakanbalta",
+      "name": "Hakan Balta",
+      "country": "Türkiye",
+      "flag": "🇹🇷",
+      "ratingBand": "6+",
+      "clubs": [
+        "Hertha Berlin",
+        "Vestel Manisaspor",
+        "Galatasaray"
+      ],
+      "clues": [
+        "Bu Türk savunma oyuncusu kariyerinde Vestel Manisaspor forması giydi.",
+        "Berlin’de doğdu ve Hertha Berlin altyapısında yetişti.",
+        "2007’de Galatasaray’a transfer oldu; kulüple beş lig şampiyonluğu kazandı ve 2018’de futbolu bıraktı.",
+        "Kariyerinde Hertha Berlin, Vestel Manisaspor ve Galatasaray’da oynadı."
+      ],
+      "retired": true,
+      "articleUrl": "https://www.tff.org/Default.aspx?ftxtId=47951&pageId=200"
+    },
+    {
+      "id": "servetcetin",
+      "name": "Servet Çetin",
+      "country": "Türkiye",
+      "flag": "🇹🇷",
+      "ratingBand": "6+",
+      "clubs": [
+        "Kartalspor",
+        "Göztepe",
+        "Denizlispor",
+        "Fenerbahçe",
+        "Sivasspor",
+        "Galatasaray",
+        "Mersin İdman Yurdu"
+      ],
+      "clues": [
+        "Bu Türk stoper kariyerinde Denizlispor forması giydi.",
+        "Iğdır’ın Tuzluca ilçesinde doğdu ve 1999’da Kartalspor’da profesyonel oldu.",
+        "Fenerbahçe’den Sivasspor’a geçti; Sivasspor’daki performansıyla Galatasaray’a transfer edildi.",
+        "Kariyerinde Kartalspor, Göztepe, Denizlispor, Fenerbahçe, Sivasspor, Galatasaray ve Mersin İdman Yurdu var."
+      ],
+      "retired": true,
+      "articleUrl": "https://www.tff.org/Default.aspx?kisiId=443959&pageId=30"
+    },
+    {
+      "id": "gokhanzan",
+      "name": "Gökhan Zan",
+      "country": "Türkiye",
+      "flag": "🇹🇷",
+      "ratingBand": "6+",
+      "clubs": [
+        "Hatayspor",
+        "Dardanelspor",
+        "Beşiktaş",
+        "Gaziantepspor",
+        "Galatasaray"
+      ],
+      "clues": [
+        "Bu Türk stoper kariyerinde Dardanelspor forması giydi.",
+        "Antakya doğumlu oyuncu 1999’da Hatayspor’da profesyonel oldu.",
+        "2003’te Beşiktaş’a transfer edildi ve 2004–05 sezonunu Gaziantepspor’da kiralık geçirdi.",
+        "Kariyerinde Hatayspor, Dardanelspor, Beşiktaş, Gaziantepspor ve Galatasaray’da oynadı."
+      ],
+      "retired": true,
+      "articleUrl": "https://www.tff.org/Resources/TFF/Documents/2-95%20Turkce.pdf#page=19"
+    },
+    {
+      "id": "emreask",
+      "name": "Emre Aşık",
+      "country": "Türkiye",
+      "flag": "🇹🇷",
+      "ratingBand": "6+",
+      "clubs": [
+        "Sönmez Filamentspor",
+        "Balıkesirspor",
+        "Fenerbahçe",
+        "İstanbulspor",
+        "Galatasaray",
+        "Beşiktaş",
+        "Ankaraspor"
+      ],
+      "clues": [
+        "Bu Türk savunma oyuncusu kariyerinde Balıkesirspor forması giydi.",
+        "Profesyonel futbola Sönmez Filamentspor’da başladı.",
+        "Galatasaray, Beşiktaş ve Fenerbahçe’de forma giydi; 2002 Dünya Kupası’nda üçüncü olan Türkiye kadrosundaydı.",
+        "Kariyerinde Balıkesirspor, Fenerbahçe, İstanbulspor, Galatasaray, Beşiktaş ve Ankaraspor’da oynadı."
+      ],
+      "retired": true,
+      "articleUrl": "https://www.tff.org/Resources/TFF/Documents/2-95%20Turkce.pdf#page=20"
+    },
+    {
+      "id": "ibrahimuzulmez",
+      "name": "İbrahim Üzülmez",
+      "country": "Türkiye",
+      "flag": "🇹🇷",
+      "ratingBand": "6+",
+      "clubs": [
+        "Gönen Spor",
+        "İskenderun Demir Çelikspor",
+        "Kardemir Karabükspor",
+        "Amasyaspor",
+        "Gaziantepspor",
+        "Beşiktaş"
+      ],
+      "clues": [
+        "Bu Türk sol bek kariyerinde Gaziantepspor forması giydi.",
+        "Beşiktaş’a geçmeden önce İskenderun Demir Çelikspor ve Kardemir Karabükspor’da oynadı.",
+        "35 yaşındayken yeniden A Millî Takım’a çağrıldı ve İspanya maçlarında forma giydi.",
+        "Kariyerinde Gönen Spor, İskenderun Demir Çelikspor, Kardemir Karabükspor, Amasyaspor, Gaziantepspor ve Beşiktaş’ta oynadı."
+      ],
+      "retired": true,
+      "articleUrl": "https://www.tff.org/Default.aspx?kisiId=24959&pageId=526"
+    },
+    {
+      "id": "ibrahimtoraman",
+      "name": "İbrahim Toraman",
+      "country": "Türkiye",
+      "flag": "🇹🇷",
+      "ratingBand": "6+",
+      "clubs": [
+        "GASKİ Spor",
+        "Gaziantepspor",
+        "Beşiktaş"
+      ],
+      "clues": [
+        "Bu Türk savunma oyuncusu kariyerinde Gaziantepspor forması giydi.",
+        "Profesyonel kariyerinin ilk döneminde GASKİ Spor’da oynadı.",
+        "2004’te Beşiktaş’a transfer oldu ve kulüpte uzun süre forma giydi.",
+        "Kariyerindeki kulüpler GASKİ Spor, Gaziantepspor ve Beşiktaş’tır."
+      ],
+      "retired": true,
+      "articleUrl": "https://www.tff.org/Default.aspx?kisiId=618819&pageId=30"
+    },
+    {
+      "id": "mehmetaurelio",
+      "name": "Mehmet Aurelio",
+      "country": "Türkiye",
+      "flag": "🇹🇷",
+      "ratingBand": "6+",
+      "clubs": [
+        "Olaria",
+        "Trabzonspor",
+        "Fenerbahçe",
+        "Real Betis",
+        "Beşiktaş"
+      ],
+      "clues": [
+        "Bu Türk millî orta saha oyuncusu kariyerinde Trabzonspor forması giydi.",
+        "Rio de Janeiro’da doğdu; Türkiye’ye gelmeden önce Olaria’da oynuyordu.",
+        "2006’da Türk vatandaşlığına geçti ve Mehmet adını aldı; EURO 2008’de Türkiye ile yarı finale çıktı.",
+        "Kariyerinde Trabzonspor, Fenerbahçe, Real Betis ve Beşiktaş’ta oynadı."
+      ],
+      "retired": true,
+      "articleUrl": "https://www.tff.org/Default.aspx?kisiId=29812&pageId=30"
+    },
+    {
+      "id": "omererdogan",
+      "name": "Ömer Erdoğan",
+      "country": "Türkiye",
+      "flag": "🇹🇷",
+      "ratingBand": "6+",
+      "clubs": [
+        "FC St. Pauli",
+        "Erzurumspor",
+        "Diyarbakırspor",
+        "Galatasaray",
+        "Malatyaspor",
+        "Bursaspor"
+      ],
+      "clues": [
+        "Bu Türk savunma oyuncusu kariyerinde Diyarbakırspor forması giydi.",
+        "Kassel’de doğdu ve genç yaşta FC St. Pauli’ye geçti.",
+        "Erzurumspor ve Galatasaray’dan sonra Bursaspor’a katıldı; 2010’da lig şampiyonluğu yaşadı.",
+        "Kariyerinde FC St. Pauli, Erzurumspor, Diyarbakırspor, Galatasaray, Malatyaspor ve Bursaspor var."
+      ],
+      "retired": true,
+      "articleUrl": "https://www.tff.org/default.aspx?1317pg=12&ftxtid=1604&pageid=286"
+    },
+    {
+      "id": "fatihakyel",
+      "name": "Fatih Akyel",
+      "country": "Türkiye",
+      "flag": "🇹🇷",
+      "ratingBand": "6+",
+      "clubs": [
+        "Galatasaray",
+        "Real Mallorca",
+        "Fenerbahçe"
+      ],
+      "clues": [
+        "Bu Türk savunma oyuncusu kariyerinde Real Mallorca forması giydi.",
+        "Galatasaray altyapısından A takıma yükseldi.",
+        "Galatasaray’la üç lig şampiyonluğu, UEFA Kupası ve UEFA Süper Kupası kazandı.",
+        "2001’de Mallorca’ya geçti; aynı yıl Türkiye’ye dönüp Fenerbahçe’de oynadı."
+      ],
+      "retired": true,
+      "articleUrl": "https://www.tff.org/Resources/Tamsaha/225/44-45/"
+    },
+    {
+      "id": "serhatakn",
+      "name": "Serhat Akın",
+      "country": "Türkiye",
+      "flag": "🇹🇷",
+      "ratingBand": "6+",
+      "clubs": [
+        "Fenerbahçe",
+        "RSC Anderlecht",
+        "1. FC Köln"
+      ],
+      "clues": [
+        "Bu Türk forvet kariyerinde Fenerbahçe forması giydi.",
+        "Fenerbahçe’deki beş sezonunda “Kadıköy’ün Boğası” lakabıyla tanındı.",
+        "Belçika’da Anderlecht’e transfer oldu; bu dönemde ağır bir sakatlık yaşadı.",
+        "Kariyerinde Fenerbahçe, Anderlecht ve 1. FC Köln formaları giydi."
+      ],
+      "retired": true,
+      "articleUrl": "https://www.tff.org/default.aspx?1317pg=3&ftxtID=5589&pageID=286"
+    },
+    {
+      "id": "ayhanakman",
+      "name": "Ayhan Akman",
+      "country": "Türkiye",
+      "flag": "🇹🇷",
+      "ratingBand": "6+",
+      "clubs": [
+        "Gaziantepspor",
+        "Beşiktaş",
+        "Galatasaray"
+      ],
+      "clues": [
+        "Bu Türk orta saha oyuncusu kariyerinde Gaziantepspor forması giydi.",
+        "1995’te Gaziantepspor’da profesyonel oldu.",
+        "Üç yıl sonra Beşiktaş’a transfer edildi; Galatasaray’da çıkış yaptı.",
+        "Kariyerindeki kulüpler arasında Gaziantepspor, Beşiktaş ve Galatasaray bulunuyor."
+      ],
+      "retired": true,
+      "articleUrl": "https://www.tff.org/Resources/TFF/Documents/2-95%20Ingilizce.pdf#page=34"
+    },
+    {
+      "id": "umitozat",
+      "name": "Ümit Özat",
+      "country": "Türkiye",
+      "flag": "🇹🇷",
+      "ratingBand": "6+",
+      "clubs": [
+        "Gençlerbirliği",
+        "Bursaspor",
+        "Fenerbahçe",
+        "1. FC Köln"
+      ],
+      "clues": [
+        "Bu Türk sol bek kariyerinde Bursaspor forması giydi.",
+        "Gençlerbirliği’nde profesyonel oldu ve 2000’de Bursaspor’a geçti.",
+        "2001’de Fenerbahçe’ye transfer edildi, takım kaptanlığı yaptı ve 2007’de FC Köln’e gitti.",
+        "Kariyerinde Gençlerbirliği, Bursaspor, Fenerbahçe ve 1. FC Köln formaları giydi."
+      ],
+      "retired": true,
+      "articleUrl": "https://www.tff.org/Resources/TFF/Documents/002011/Mac-Kitaplari/2010-2011-Turkiye-Kupasi-Kitabi.pdf#page=35"
+    },
+    {
+      "id": "egemenkorkmaz",
+      "name": "Egemen Korkmaz",
+      "country": "Türkiye",
+      "flag": "🇹🇷",
+      "ratingBand": "6+",
+      "clubs": [
+        "Balıkesirspor",
+        "Kartalspor",
+        "Bursaspor",
+        "Trabzonspor",
+        "Beşiktaş",
+        "Fenerbahçe",
+        "FC Wil 1900",
+        "İstanbul Başakşehir",
+        "BB Erzurumspor"
+      ],
+      "clues": [
+        "Bu Türk stoper kariyerinde Kartalspor forması giydi.",
+        "Futbol hayatına Balıkesirspor’da başladı.",
+        "Trabzonspor, Beşiktaş ve Fenerbahçe’de oynadı; Fenerbahçe ile lig, kupa ve Süper Kupa kazandı.",
+        "Kariyerinde Bursaspor, Trabzonspor, Beşiktaş, Fenerbahçe, FC Wil 1900 ve İstanbul Başakşehir de var."
+      ],
+      "retired": true,
+      "articleUrl": "https://www.tff.org/Default.aspx?ftxtId=47725&pageId=200"
+    },
+    {
+      "id": "serkanbalc",
+      "name": "Serkan Balcı",
+      "country": "Türkiye",
+      "flag": "🇹🇷",
+      "ratingBand": "6+",
+      "clubs": [
+        "Pamukspor",
+        "Bodrum Yalıkavakspor",
+        "Gençlerbirliği",
+        "Fenerbahçe",
+        "Trabzonspor",
+        "Antalyaspor"
+      ],
+      "clues": [
+        "Bu Türk sağ bek kariyerinde Gençlerbirliği forması giydi.",
+        "Futbola Pamukspor’da başladı, Bodrum Yalıkavakspor’da oynadı.",
+        "Gençlerbirliği’nden sonra Fenerbahçe’ye geçti ve lig şampiyonluğu yaşadı.",
+        "Kariyerinde Trabzonspor ve Antalyaspor’da da forma giydi."
+      ],
+      "retired": true,
+      "articleUrl": "https://www.tff.org/default.aspx?ftxtID=3148&pageID=286"
+    },
+    {
+      "id": "gokhanunal",
+      "name": "Gökhan Ünal",
+      "country": "Türkiye",
+      "flag": "🇹🇷",
+      "ratingBand": "6+",
+      "clubs": [
+        "Yozgatspor",
+        "Kayserispor",
+        "Trabzonspor",
+        "Fenerbahçe",
+        "İstanbul Başakşehir"
+      ],
+      "clues": [
+        "Bu Türk forvet kariyerinde Yozgatspor forması giydi.",
+        "Kayserispor’da gösterdiği performansla millî takıma yükseldi.",
+        "2005–06 sezonunda Kayserispor formasıyla Süper Lig gol kralı oldu.",
+        "Kariyerinde Trabzonspor, Fenerbahçe ve İstanbul Başakşehir’de de oynadı."
+      ],
+      "retired": true,
+      "articleUrl": "https://www.tff.org/default.aspx?kisiId=557340&pageId=30"
+    }
 ];
