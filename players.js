@@ -538,5 +538,461 @@ window.PLAYER_POOL = [
       ],
       "retired": true,
       "articleUrl": "https://www.tff.org/default.aspx?kisiId=557340&pageId=30"
+    },
+
+  {
+      "id": "salihucan",
+      "name": "Salih Uçan",
+      "country": "Türkiye",
+      "flag": "🇹🇷",
+      "ratingBand": "6+",
+      "clubs": [
+        "Bucaspor",
+        "Fenerbahçe",
+        "Roma",
+        "Empoli",
+        "Alanyaspor",
+        "Beşiktaş",
+        "İstanbul Başakşehir",
+        "Gençlerbirliği"
+      ],
+      "clues": [
+        "Bu Türk orta saha oyuncusu kariyerinde Bucaspor forması giydi.",
+        "Bucaspor’da 16 yaşındayken Süper Lig’de şans buldu.",
+        "Fenerbahçe’den İtalya’ya gidip Roma ve Empoli’de oynadı.",
+        "Kariyerinde Alanyaspor, Beşiktaş, İstanbul Başakşehir ve Gençlerbirliği de var."
+      ],
+      "retired": false,
+      "sourceUrl": "https://www.tff.org/Default.aspx?kisiId=884378&pageId=526"
+    },
+    {
+      "id": "efecankaraca",
+      "name": "Efecan Karaca",
+      "country": "Türkiye",
+      "flag": "🇹🇷",
+      "ratingBand": "6+",
+      "clubs": [
+        "Kireçburnu",
+        "Galatasaray",
+        "Kartalspor",
+        "Adanaspor",
+        "Karabükspor",
+        "Alanyaspor",
+        "Sarıyer"
+      ],
+      "clues": [
+        "Bu Türk kanat oyuncusu kariyerinde Alanyaspor forması giydi.",
+        "İstanbul’da doğdu ve Galatasaray altyapısında yetişti.",
+        "Uzun süre alt liglerde oynadıktan sonra 29 yaşında A Millî Takım’a seçildi.",
+        "Kariyerinde Galatasaray, Adanaspor, Karabükspor, Alanyaspor ve Sarıyer de var."
+      ],
+      "retired": false,
+      "sourceUrl": "https://www.tff.org/Default.aspx?kisiId=707223&pageId=526"
+    },
+    {
+      "id": "alperpotuk",
+      "name": "Alper Potuk",
+      "country": "Türkiye",
+      "flag": "🇹🇷",
+      "ratingBand": "6+",
+      "clubs": [
+        "Eskişehirspor",
+        "Fenerbahçe",
+        "MKE Ankaragücü",
+        "Bodrum FK"
+      ],
+      "clues": [
+        "Bu Türk orta saha oyuncusu kariyerinde Eskişehirspor forması giydi.",
+        "Bolvadin’de doğdu ve Eskişehirspor’da profesyonel oldu.",
+        "2013’te Fenerbahçe’ye transfer edildi; Türkiye A millî takımında da oynadı.",
+        "Kariyerinde Eskişehirspor, Fenerbahçe, Ankaragücü ve Bodrum FK var."
+      ],
+      "retired": false,
+      "sourceUrl": "https://www.tff.org/Default.aspx?kisiID=845749&pageID=30"
+    },
+    {
+      "id": "oguzhanozyakup",
+      "name": "Oğuzhan Özyakup",
+      "country": "Türkiye",
+      "flag": "🇹🇷",
+      "ratingBand": "6+",
+      "clubs": [
+        "AZ Alkmaar",
+        "Arsenal",
+        "Beşiktaş",
+        "Feyenoord"
+      ],
+      "clues": [
+        "Bu Türk orta saha oyuncusu kariyerinde Arsenal forması giydi.",
+        "Hollanda’da doğdu ve genç yaşta AZ Alkmaar altyapısından Arsenal’e geçti.",
+        "2012’de Beşiktaş’a katıldı; 2015–16 sezonundaki şampiyonlukta takımın önemli oyuncularındandı.",
+        "Kariyerinde AZ Alkmaar, Arsenal, Beşiktaş ve Feyenoord var."
+      ],
+      "retired": false,
+      "sourceUrl": "https://www.tff.org/Default.aspx?kisiID=1344467&pageID=30"
+    },
+    {
+      "id": "yunusmall",
+      "name": "Yunus Mallı",
+      "country": "Türkiye",
+      "flag": "🇹🇷",
+      "ratingBand": "6+",
+      "clubs": [
+        "Borussia Mönchengladbach",
+        "Mainz 05",
+        "Wolfsburg",
+        "Trabzonspor",
+        "Konyaspor"
+      ],
+      "clues": [
+        "Bu Türk oyun kurucu kariyerinde Mainz 05 forması giydi.",
+        "Almanya’da yetişti ve genç millî takımlarda Almanya’yı temsil etti.",
+        "A millî takım tercihini Türkiye’den yana yaptı ve Katar maçında ilk kez oynadı.",
+        "Kariyerinde Mainz 05, Wolfsburg, Trabzonspor ve Konyaspor da bulunuyor."
+      ],
+      "retired": false,
+      "sourceUrl": "https://www.tff.org/Default.aspx?kisiId=1856350&pageId=30"
+    },
+    {
+      "id": "sinangumus",
+      "name": "Sinan Gümüş",
+      "country": "Türkiye",
+      "flag": "🇹🇷",
+      "ratingBand": "6+",
+      "clubs": [
+        "VfB Stuttgart",
+        "Galatasaray",
+        "Genoa",
+        "Antalyaspor",
+        "Eyüpspor"
+      ],
+      "clues": [
+        "Bu Türk hücum oyuncusu kariyerinde Galatasaray forması giydi.",
+        "Almanya’nın Pfullendorf kentinde doğdu ve futbola Almanya’da başladı.",
+        "Galatasaray’a Stuttgart’tan transfer edildi; A takımla çıktığı ilk maçta gol attı.",
+        "Kariyerinde Genoa, Antalyaspor ve Eyüpspor’da da oynadı."
+      ],
+      "retired": false,
+      "sourceUrl": "https://www.tff.org/Default.aspx?kisiId=1724376&pageId=526"
+    },
+    {
+      "id": "ahmetoguz",
+      "name": "Ahmet Oğuz",
+      "country": "Türkiye",
+      "flag": "🇹🇷",
+      "ratingBand": "6+",
+      "clubs": [
+        "Hacettepe",
+        "Gençlerbirliği",
+        "Sivasspor",
+        "Konyaspor"
+      ],
+      "clues": [
+        "Bu Türk sağ bek kariyerinde Hacettepe forması giydi.",
+        "Gençlerbirliği altyapısında yetişti ve 2012’de Hacettepe’de profesyonel oldu.",
+        "2014’te Gençlerbirliği A takımına geçti.",
+        "Kariyerinde Sivasspor ve Konyaspor da bulunuyor."
+      ],
+      "retired": false,
+      "sourceUrl": "https://www.tff.org/Default.aspx?kisiID=654985&pageID=30"
+    },
+    {
+      "id": "mustafapektemek",
+      "name": "Mustafa Pektemek",
+      "country": "Türkiye",
+      "flag": "🇹🇷",
+      "ratingBand": "6+",
+      "clubs": [
+        "Sakaryaspor",
+        "Sarıyer",
+        "Gençlerbirliği",
+        "Beşiktaş",
+        "İstanbul Başakşehir",
+        "Kasımpaşa",
+        "Kayserispor",
+        "Güzide Gebze"
+      ],
+      "clues": [
+        "Bu Türk forvet kariyerinde Sakaryaspor forması giydi.",
+        "Akyazı’da amatör olarak futbola başladı ve Sarıyer’de kiralık oynadı.",
+        "Gençlerbirliği’nde parladı; ardından Beşiktaş’a transfer oldu.",
+        "TFF kayıtlarında kariyerinde Başakşehir, Kasımpaşa, Kayserispor ve Güzide Gebze de var."
+      ],
+      "retired": false,
+      "sourceUrl": "https://www.tff.org/Default.aspx?kisiID=770691&pageId=526"
+    },
+    {
+      "id": "ersangulum",
+      "name": "Ersan Gülüm",
+      "country": "Türkiye",
+      "flag": "🇹🇷",
+      "ratingBand": "6+",
+      "clubs": [
+        "Manisaspor",
+        "Elazığspor",
+        "Adanaspor",
+        "Beşiktaş",
+        "Shanghai Shenhua",
+        "Antalyaspor"
+      ],
+      "clues": [
+        "Bu Türk stoper kariyerinde Elazığspor forması giydi.",
+        "Avustralya’da doğdu ve Türkiye’ye gelmeden önce Avustralya’da futbol oynadı.",
+        "Adanaspor’daki çıkışından sonra Beşiktaş’a transfer edildi.",
+        "Kariyerinde Manisaspor, Elazığspor, Adanaspor, Beşiktaş ve Antalyaspor var."
+      ],
+      "retired": false,
+      "sourceUrl": "https://www.tff.org/Default.aspx?kisiID=981559&pageID=30"
+    },
+    {
+      "id": "omertoprak",
+      "name": "Ömer Toprak",
+      "country": "Türkiye",
+      "flag": "🇹🇷",
+      "ratingBand": "6+",
+      "clubs": [
+        "FV Ravensburg",
+        "SC Freiburg",
+        "Bayer Leverkusen",
+        "Borussia Dortmund",
+        "Werder Bremen",
+        "Antalyaspor"
+      ],
+      "clues": [
+        "Bu Türk stoper kariyerinde Bayer Leverkusen forması giydi.",
+        "Ravensburg’da doğdu ve futbola memleketinin takımı FV Ravensburg’da başladı.",
+        "Freiburg’dan sonra Leverkusen’e transfer oldu; Almanya U19 ile Avrupa şampiyonluğu yaşadı.",
+        "Türkiye millî takımını seçtikten sonra Dortmund, Werder Bremen ve Antalyaspor’da da oynadı."
+      ],
+      "retired": false,
+      "sourceUrl": "https://www.tff.org/default.aspx?ftxtID=13478&pageID=202"
+    },
+    {
+      "id": "mevluterdinc",
+      "name": "Mevlüt Erdinç",
+      "country": "Türkiye",
+      "flag": "🇹🇷",
+      "ratingBand": "6+",
+      "clubs": [
+        "Sochaux",
+        "Paris Saint-Germain",
+        "Rennes",
+        "Saint-Étienne",
+        "Hannover 96",
+        "İstanbul Başakşehir",
+        "Fenerbahçe",
+        "Kocaelispor",
+        "Ümraniyespor"
+      ],
+      "clues": [
+        "Bu Türk forvet kariyerinde Sochaux forması giydi.",
+        "Fransa’da doğdu; 14 yaşında Sochaux altyapısına katıldı.",
+        "Türkiye millî takımındaki ilk maçında, U19 seviyesinde gol attı.",
+        "Fransa’daki Rennes ve PSG’nin yanı sıra Fenerbahçe, Başakşehir ve Kocaelispor’da da oynadı."
+      ],
+      "retired": false,
+      "sourceUrl": "https://www.tff.org/Default.aspx?kisiID=1063461&pageId=526"
+    },
+    {
+      "id": "mehmettopuz",
+      "name": "Mehmet Topuz",
+      "country": "Türkiye",
+      "flag": "🇹🇷",
+      "ratingBand": "6+",
+      "clubs": [
+        "Kayseri Yolspor",
+        "Kayserispor",
+        "Fenerbahçe"
+      ],
+      "clues": [
+        "Bu Türk orta saha oyuncusu kariyerinde Kayserispor forması giydi.",
+        "Yozgat’ta doğdu ve futbola Kayseri Yolspor’da başladı.",
+        "Kayserispor’daki performansının ardından Fenerbahçe’ye transfer edildi.",
+        "Türkiye A millî takımında forma giydi; kariyerinde Kayserispor ve Fenerbahçe öne çıktı."
+      ],
+      "retired": true,
+      "sourceUrl": "https://www.tff.org/Default.aspx?kisiId=530312&pageId=526"
+    },
+    {
+      "id": "aydnylmaz",
+      "name": "Aydın Yılmaz",
+      "country": "Türkiye",
+      "flag": "🇹🇷",
+      "ratingBand": "6+",
+      "clubs": [
+        "Galatasaray",
+        "İstanbul Başakşehir",
+        "Kasımpaşa",
+        "Karabükspor",
+        "Göztepe",
+        "Menemen",
+        "İskenderunspor"
+      ],
+      "clues": [
+        "Bu Türk kanat oyuncusu kariyerinde Galatasaray forması giydi.",
+        "Galatasaray altyapısında yetişti ve 2005–06 sezonunda A takımda oynamaya başladı.",
+        "İlk A takım maçında gol attı; Türkiye millî takımına dört yıl aradan sonra yeniden çağrıldı.",
+        "Kariyerinde Başakşehir, Kasımpaşa, Karabükspor, Göztepe ve İskenderunspor da var."
+      ],
+      "retired": false,
+      "sourceUrl": "https://www.tff.org/Default.aspx?kisiId=690325&pageId=526"
+    },
+    {
+      "id": "yektakurtulus",
+      "name": "Yekta Kurtuluş",
+      "country": "Türkiye",
+      "flag": "🇹🇷",
+      "ratingBand": "6+",
+      "clubs": [
+        "İzmirspor",
+        "Kasımpaşa",
+        "Galatasaray",
+        "Antalyaspor",
+        "Sivasspor"
+      ],
+      "clues": [
+        "Bu Türk orta saha oyuncusu kariyerinde Kasımpaşa forması giydi.",
+        "İzmirspor altyapısında yetişti ve bu kulüpte 14 yıl geçirdi.",
+        "Kasımpaşa’daki çıkışının ardından Galatasaray’a transfer edildi.",
+        "Kariyerinde İzmirspor, Kasımpaşa, Galatasaray, Antalyaspor ve Sivasspor var."
+      ],
+      "retired": true,
+      "sourceUrl": "https://www.tff.org/default.aspx?1317pg=1&ftxtID=8810&pageID=286"
+    },
+    {
+      "id": "sercansararer",
+      "name": "Sercan Sararer",
+      "country": "Türkiye",
+      "flag": "🇹🇷",
+      "ratingBand": "6+",
+      "clubs": [
+        "Greuther Fürth",
+        "VfB Stuttgart",
+        "Fortuna Düsseldorf",
+        "Gençlerbirliği",
+        "Fatih Karagümrük"
+      ],
+      "clues": [
+        "Bu Türk kanat oyuncusu kariyerinde Greuther Fürth forması giydi.",
+        "Almanya’da doğdu ve futbol hayatını Almanya’da sürdürdü.",
+        "Türkiye A millî takımında Avrupa turnesi sırasında gösterdiği performansla dikkat çekti.",
+        "Kariyerinde Stuttgart, Fortuna Düsseldorf, Gençlerbirliği ve Fatih Karagümrük de var."
+      ],
+      "retired": false,
+      "sourceUrl": "https://www.tff.org/default.aspx?ftxtID=15571&pageID=286"
+    },
+    {
+      "id": "barsozbek",
+      "name": "Barış Özbek",
+      "country": "Türkiye",
+      "flag": "🇹🇷",
+      "ratingBand": "6+",
+      "clubs": [
+        "Schwerin",
+        "Galatasaray",
+        "Trabzonspor",
+        "Kayserispor",
+        "Fatih Karagümrük"
+      ],
+      "clues": [
+        "Bu Türk orta saha oyuncusu kariyerinde Galatasaray forması giydi.",
+        "Almanya’da doğdu ve futbola Schwerin’de başladı.",
+        "Galatasaray’dan sonra Trabzonspor’da da forma giydi.",
+        "TFF kariyer kaydında Kayserispor ve Fatih Karagümrük de yer alıyor."
+      ],
+      "retired": true,
+      "sourceUrl": "https://www.tff.org/Default.aspx?kisiId=1064222&pageId=30"
+    },
+    {
+      "id": "hakanarkan",
+      "name": "Hakan Arıkan",
+      "country": "Türkiye",
+      "flag": "🇹🇷",
+      "ratingBand": "6+",
+      "clubs": [
+        "Kocaelispor",
+        "Ankaraspor",
+        "Beşiktaş",
+        "Mersin İdman Yurdu",
+        "Kayserispor",
+        "Trabzonspor",
+        "Antalyaspor"
+      ],
+      "clues": [
+        "Bu Türk kaleci kariyerinde Beşiktaş forması giydi.",
+        "Karamürsel’de doğdu ve Kullar 1975’te futbola başladı.",
+        "Mersin İdman Yurdu ve Kayserispor’da da kalecilik yaptı.",
+        "Kariyerinde Kocaelispor, Ankaraspor, Beşiktaş, Trabzonspor ve Antalyaspor var."
+      ],
+      "retired": true,
+      "sourceUrl": "https://www.tff.org/Default.aspx?kisiId=336983&pageId=30"
+    },
+    {
+      "id": "serdarkesimal",
+      "name": "Serdar Kesimal",
+      "country": "Türkiye",
+      "flag": "🇹🇷",
+      "ratingBand": "6+",
+      "clubs": [
+        "1. FC Köln II",
+        "Kayserispor",
+        "Fenerbahçe"
+      ],
+      "clues": [
+        "Bu Türk stoper kariyerinde Kayserispor forması giydi.",
+        "Almanya’da Wuppertal’de futbol oynadıktan sonra Köln’ün ikinci takımına geçti.",
+        "Köln II’deki ilk sezonunda şampiyonluk yaşadı ve ardından Kayserispor’a transfer oldu.",
+        "Fenerbahçe’de de forma giydi ve Türkiye A millî takımında oynadı."
+      ],
+      "retired": true,
+      "sourceUrl": "https://www.tff.org/default.aspx?ftxtID=7568&pageID=286"
+    },
+    {
+      "id": "mehmetekici",
+      "name": "Mehmet Ekici",
+      "country": "Türkiye",
+      "flag": "🇹🇷",
+      "ratingBand": "6+",
+      "clubs": [
+        "Unterhaching",
+        "Bayern Münih",
+        "1. FC Nürnberg",
+        "Werder Bremen",
+        "Trabzonspor",
+        "Fenerbahçe"
+      ],
+      "clues": [
+        "Bu Türk orta saha oyuncusu kariyerinde Werder Bremen forması giydi.",
+        "Münih’te doğdu; futbola Unterhaching’de başlayıp Bayern Münih altyapısına geçti.",
+        "Almanya genç millî takımlarında oynadıktan sonra A millî takım tercihini Türkiye’den yana yaptı.",
+        "Kariyerinde Nürnberg, Trabzonspor ve Fenerbahçe de var."
+      ],
+      "retired": true,
+      "sourceUrl": "https://www.tff.org/Default.aspx?ftxtID=11147&pageID=202"
+    },
+    {
+      "id": "yusuferdogan",
+      "name": "Yusuf Erdoğan",
+      "country": "Türkiye",
+      "flag": "🇹🇷",
+      "ratingBand": "6+",
+      "clubs": [
+        "Araklıspor",
+        "1461 Trabzon",
+        "Trabzonspor",
+        "Bursaspor",
+        "Kasımpaşa",
+        "Adana Demirspor",
+        "Galatasaray",
+        "Esenler Erokspor"
+      ],
+      "clues": [
+        "Bu Türk kanat oyuncusu kariyerinde 1461 Trabzon forması giydi.",
+        "Araklıspor’da oynarken keşfedildi ve 1461 Trabzon’a geçti.",
+        "1461 Trabzon’un Galatasaray’ı Türkiye Kupası’ndan elemesiyle futbol kamuoyunun dikkatini çekti.",
+        "Kariyerinde Trabzonspor, Bursaspor, Kasımpaşa, Adana Demirspor ve Esenler Erokspor var."
+      ],
+      "retired": false,
+      "sourceUrl": "https://www.tff.org/Default.aspx?kisiId=1003853&pageId=526"
     }
 ];
